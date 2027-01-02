@@ -24,12 +24,13 @@ npm run dev
 
 Open http://localhost:3000. The first start creates sample data in `data/status.json`. Use your token to sign in at `/admin`.
 
-With Docker:
+With Docker, you can start the [published image](https://github.com/ayeshasadiqa415/status-page/pkgs/container/status-page) without downloading the code:
 
 ```sh
-docker build -t status-page .
-docker run -p 3000:3000 -e STATUS_API_TOKEN=change-me -v status-data:/data status-page
+docker run -p 3000:3000 -e STATUS_API_TOKEN=change-me -v status-data:/data ghcr.io/ayeshasadiqa415/status-page
 ```
+
+To build the image yourself, run `docker build -t status-page .`.
 
 `npm test` runs the tests.
 
